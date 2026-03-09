@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elegant Spaces Studio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f7f7f7;
+color:#333;
+}
+
+/* Navigation */
+
+nav{
+background:#111;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h1{
+font-size:22px;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+/* Hero */
+
+.hero{
+height:80vh;
+background:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.hero h2{
+font-size:50px;
+background:rgba(0,0,0,0.5);
+padding:20px;
+}
+
+/* Sections */
+
+section{
+padding:60px 10%;
+text-align:center;
+}
+
+section h2{
+margin-bottom:20px;
+font-size:32px;
+}
+
+/* Partners */
+
+.partners{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+width:250px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+margin:10px 0;
+}
+
+/* Services */
+
+.services{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.service-box{
+background:white;
+padding:20px;
+width:250px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* Portfolio */
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.portfolio img{
+width:100%;
+border-radius:10px;
+}
+
+/* Contact */
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input, textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+border:none;
+background:#111;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>Elegant Spaces</h1>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#partners">Partners</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h2>Designing Beautiful Interiors</h2>
+</div>
+
+<section id="about">
+<h2>About Our Studio</h2>
+<p>
+Elegant Spaces Studio is a creative interior design firm founded by three passionate designers. 
+We specialize in residential, commercial, and luxury interior design solutions that combine beauty and functionality.
+</p>
+</section>
+
+<section id="partners">
+<h2>Our Partners</h2>
+
+<div class="partners">
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/women/45.jpg">
+<h3>Aruna Sharma</h3>
+<p>Lead Interior Designer</p>
+</div>
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<h3>Rahul Verma</h3>
+<p>Architect & Space Planner</p>
+</div>
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/women/68.jpg">
+<h3>Sneha Patel</h3>
+<p>Creative Decor Specialist</p>
+</div>
+
+</div>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="service-box">
+<h3>Home Interiors</h3>
+<p>Complete residential interior design solutions.</p>
+</div>
+
+<div class="service-box">
+<h3>Office Design</h3>
+<p>Modern and productive workspace interiors.</p>
+</div>
+
+<div class="service-box">
+<h3>3D Visualization</h3>
+<p>Realistic 3D interior concepts before execution.</p>
+</div>
+
+<div class="service-box">
+<h3>Renovation</h3>
+<p>Transforming old spaces into modern designs.</p>
+</div>
+
+</div>
+</section>
+
+<section id="portfolio">
+<h2>Our Portfolio</h2>
+
+<div class="portfolio">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0">
+<img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f">
+<img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0">
+<img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed">
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Elegant Spaces Studio | 3 Partner Interior Design Firm</p>
+</footer>
+
+</body>
+</html>
